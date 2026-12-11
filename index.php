@@ -27,3 +27,4 @@ echo "pajak: ". $produk->pajak()."%";
 echo "<br/>";
 echo "<br/>";
 echo "total harga setelah pajak: Rp. ". $produk->total();
+?>
